@@ -336,39 +336,36 @@
         <!-- Hero Section -->
         <section class="relative min-h-[100dvh] flex items-center justify-center px-4 md:px-margin-desktop bg-deep-forest">
             <div class="absolute inset-0 z-0 overflow-hidden">
-                <div class="hero-zoom bg-cover bg-center w-full h-full opacity-70"
+                <div class="hero-zoom bg-cover bg-center w-full h-full opacity-60"
                     style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAARBVSF6rQVtFHMS93VMscRvHAGBk-xO9IjrNezLi7TcwKjoQNDFmTACknPPgmcbWMDVHNdpGRKg4nWsXe5XXEnf7E_fkLEMj98zf1gQlx6ExXr-TlHhUUGFZ1wDcY4r6L2iQxENNvbsi5I0MXCD_b3kM__-XmZH-BgKHsRLhcw1fNZNH3gWt8HFBwb0L9lyh2_0Mq-Wyk-VIxQw7_uBhfncV4dtpXLUbZYCeyjuvcUlPev6QhOxpw')">
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-b from-deep-forest/40 via-transparent to-deep-forest/80">
+                <div class="absolute inset-0 bg-gradient-to-r from-deep-forest/40 via-deep-forest/20 to-deep-forest/90">
                 </div>
             </div>
             
             <div class="relative z-10 w-full max-w-container-max mx-auto flex flex-col justify-center min-h-[100dvh] pt-28 pb-16">
-                <!-- Double-Bezel Nested Card -->
-                <div class="double-bezel max-w-xl md:max-w-2xl ml-auto mr-0 ambient-shadow transform translate-y-4 md:translate-y-8">
-                    <div class="double-bezel-inner p-8 md:p-14 flex flex-col items-start relative">
-                        <div class="absolute -top-5 -left-5 w-14 h-14 rounded-full bg-warm-sand flex flex-col items-center justify-center text-white font-label-caps text-[9px] tracking-widest leading-none shadow-md">
-                            <span>EST</span>
-                            <span class="font-bold mt-0.5">2026</span>
-                        </div>
-                        <span class="font-label-caps text-label-caps text-warm-sand mb-3">Quiet Luxury Retreat</span>
-                        <h1 class="font-display-lg text-5xl md:text-7xl text-deep-forest leading-[1.05] mb-6 italic">
-                            Quiet Luxury.
-                        </h1>
-                        <p class="font-body-lg text-body-lg text-deep-forest/80 mb-8">
-                            Sebuah peristirahatan keluarga eksklusif & tenang di Banyumanik, hanya selangkah dari kampus UNDIP Semarang. Menyewakan satu rumah utuh demi privasi mutlak momen berharga Anda.
-                        </p>
-                        <div class="flex flex-wrap gap-4 items-center w-full sm:w-auto">
-                            <button class="w-full sm:w-auto bg-deep-forest text-soft-parchment font-label-caps text-label-caps px-8 py-4.5 rounded-full hover:bg-warm-sand active:scale-95 transition-all duration-300 shadow-sm flex items-center justify-center gap-2 group" onclick="scrollToInquiry()">
-                                Reserve Your Stay
-                                <span class="w-5 h-5 rounded-full bg-soft-parchment/15 text-soft-parchment flex items-center justify-center transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
-                                    <span class="material-symbols-outlined text-[9px] font-bold">arrow_outward</span>
-                                </span>
-                            </button>
-                            <a class="w-full sm:w-auto text-center text-deep-forest font-label-caps text-label-caps border-b border-deep-forest/20 pb-1.5 hover:text-warm-sand hover:border-warm-sand transition-all duration-300" href="#rooms">
-                                Lihat Kamar
-                            </a>
-                        </div>
+                <!-- Text Content Block Directly Over Image -->
+                <div class="max-w-xl md:max-w-2xl ml-auto mr-0 flex flex-col items-start relative transform translate-y-4 md:translate-y-8">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="bg-warm-sand text-deep-forest font-label-caps text-[9px] px-4 py-1.5 rounded-full font-bold shadow-md">EST 2026</span>
+                        <span class="font-label-caps text-label-caps text-warm-sand">Quiet Luxury Retreat</span>
+                    </div>
+                    <h1 class="font-display-lg text-5xl md:text-7xl text-soft-parchment leading-[1.05] mb-6 italic drop-shadow-md">
+                        Quiet Luxury.
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-soft-parchment/90 mb-8 max-w-xl drop-shadow-sm">
+                        Sebuah peristirahatan keluarga eksklusif & tenang di Banyumanik, hanya selangkah dari kampus UNDIP Semarang. Menyewakan satu rumah utuh demi privasi mutlak momen berharga Anda.
+                    </p>
+                    <div class="flex flex-wrap gap-4 items-center w-full sm:w-auto">
+                        <button class="w-full sm:w-auto bg-warm-sand text-deep-forest font-label-caps text-label-caps px-8 py-4.5 rounded-full hover:bg-soft-parchment active:scale-95 transition-all duration-300 shadow-md flex items-center justify-center gap-2 group" onclick="scrollToInquiry()">
+                            Reserve Your Stay
+                            <span class="w-5 h-5 rounded-full bg-deep-forest/10 text-deep-forest flex items-center justify-center transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                                <span class="material-symbols-outlined text-[9px] font-bold">arrow_outward</span>
+                            </span>
+                        </button>
+                        <a class="w-full sm:w-auto text-center text-soft-parchment font-label-caps text-label-caps border-b border-soft-parchment/30 pb-1.5 hover:text-warm-sand hover:border-warm-sand transition-all duration-300" href="#rooms">
+                            Lihat Kamar
+                        </a>
                     </div>
                 </div>
             </div>
